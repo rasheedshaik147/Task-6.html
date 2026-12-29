@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header><p class="eyebrow">STAY FOCUSED</p><h1>My Tasks</h1><p>Plan your day. Make progress.</p></header>
+    <section class="stats">
+      <div><span>Total tasks</span><strong id="total">0</strong></div>
+      <div><span>Completed</span><strong id="completed">0</strong></div>
+      <div><span>Remaining</span><strong id="remaining">0</strong></div>
+    </section>
+    <section class="panel">
+      <h2>Add a task</h2>
+      <form id="taskForm">
+        <label class="wide">Task name<input id="taskTitle" maxlength="100" placeholder="e.g. Practise JavaScript" required></label>
+        <label>Priority<select id="priority"><option>Low</option><option selected>Medium</option><option>High</option></select></label>
+        <label>Due date<input id="dueDate" type="date"></label>
+        <button type="submit">＋ Add task</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+    <section class="panel">
+      <div class="list-head"><div><h2>Your task list</h2><p>Your tasks are saved in this browser.</p></div><input id="search" type="search" placeholder="Search tasks..." aria-label="Search tasks"></div>
+      <nav class="filters"><button type="button" data-filter="all" class="active">All</button><button type="button" data-filter="active">Active</button><button type="button" data-filter="completed">Completed</button></nav>
+      <div id="taskList"></div><p id="empty">No tasks yet. Add your first task above.</p>
+    </section>
+    <footer>Built with HTML, CSS and JavaScript</footer>
+  </main>
+</body>
+</html>
